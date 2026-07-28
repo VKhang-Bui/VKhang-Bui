@@ -4,7 +4,15 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=276DC3&width=500&lines=Bioinformatics+Learner;Fungal+Genomics+%26+RNA-seq;Dry+Lab+Researcher" alt="Typing SVG" />
 </p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=VKhang-Bui&color=276DC3&style=flat-square)
+<!-- Status Badges Grid -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=VKhang-Bui&label=PROFILE+VIEWS&color=10B981&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Institution-Dong_Thap_University-8B5CF6?style=for-the-badge&logo=education&logoColor=white" />
+  <img src="https://img.shields.io/badge/Research-Fungal_Genomics-10B981?style=for-the-badge&logo=dna&logoColor=white" />
+  <img src="https://img.shields.io/badge/Focus-Pangenomics_%26_RNA--seq-6366F1?style=for-the-badge" />
+</p>
+
+<br/>
 
 ## 🔬 About Me
 
