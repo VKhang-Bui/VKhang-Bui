@@ -24,10 +24,10 @@ Bioinformatics & Dry Lab Researcher | Biotechnology Student
 
 ## GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=nord)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=nord)
+![Stats](https://github-readme-stats.vercel.app/api?username=VKhang-Bui&show_icons=true&theme=nord)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VKhang-Bui&layout=compact&theme=nord)
 
 ## Contact
 
-- **Email:** your.email@example.com
+- **Email:** btai37999@gmail.com
 - **LinkedIn:** [LinkedIn Profile](https://linkedin.com)
