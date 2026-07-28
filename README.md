@@ -1,19 +1,26 @@
-# Hi there, I'm VKhang 👋
+# Hi there, I'm VKhang-Bui 👋
 
-Bioinformatics & Dry Lab Researcher | Biotechnology Student
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=276DC3&width=500&lines=Bioinformatics+Learner;Fungal+Genomics+%26+RNA-seq;Dry+Lab+Researcher" alt="Typing SVG" />
+</p>
 
-## About Me
+![Profile Views](https://komarev.com/ghpvc/?username=VKhang-Bui&color=276DC3&style=flat-square)
 
-- 🎓 Biotechnology student focusing on Bioinformatics and Computational Biology.
-- 🧪 Working in Dry Lab research, analyzing biological data and computational workflows.
-- 🔬 Key interests: Computational Genomics, Sequence Analysis, and Biological Data Pipelines.
+## 🔬 About Me
 
-## Tech Stack & Roadmap
+- 🎓 **Education:** Biotechnology student specializing in **Bioinformatics & Computational Biology** (Dry Lab).
+- 🍄 **Research Focus:** **Fungi** (Fungal Genomics & Mycology).
+- 🔬 **Core Interests:**
+  - **Pangenomics:** Pangenome analysis & comparative genomics.
+  - **RNA-seq:** Transcriptomics, differential gene expression & RNA sequencing analysis.
+  - **Automated Pipelines:** Building bash/scripting workflows for biological sequence processing.
 
-- **Current Tools:** Bash, Linux CLI, Git
+## 🛠 Tech Stack & Roadmap
+
+- **Current Skills:** Bash, Linux CLI, Git
 - **Learning Roadmap:** Bash ➔ R ➔ C++ ➔ Python
 
-## Badges
+## 🏷 Badges
 
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -22,12 +29,19 @@ Bioinformatics & Dry Lab Researcher | Biotechnology Student
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+## 📈 Activity Graph
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=VKhang-Bui&theme=react-dark)
+
 ## GitHub Stats
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=VKhang-Bui&show_icons=true&theme=nord)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VKhang-Bui&layout=compact&theme=nord)
 
-## Contact
+## 📫 Contact
 
-- **Email:** btai37999@gmail.com
-- **LinkedIn:** [LinkedIn Profile](https://linkedin.com)
+- 🌐 **GitHub:** [VKhang-Bui](https://github.com/VKhang-Bui)
+- ✉️ **Email:** btai37999@gmail.com
+- 💼 **LinkedIn:** [LinkedIn Profile](https://linkedin.com)
+
+
