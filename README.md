@@ -1,8 +1,8 @@
 # Hi there, I'm VKhang-Bui 👋
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=276DC3&width=500&lines=Bioinformatics+Learner;Fungal+Genomics+%26+RNA-seq;Dry+Lab+Researcher" alt="Typing SVG" />
-</p>
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=10B981&center=true&vCenter=true&width=800&height=50&lines=Hi+there!+I'm+VKhang+-+Bui+👋;Biotechnology+Student+@+Dong+Thap+University+(DThu);Fungal+Genomics+%7C+Pangenomics+%7C+RNA-seq;Dry+Lab+Pipeline+Automation+%26+Omics+Data+Analysis" alt="Typing Banner" />
+</h1>
 
 <!-- Status Badges Grid -->
 <p align="center">
