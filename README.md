@@ -9,7 +9,7 @@
   <img src="https://komarev.com/ghpvc/?username=VKhang-Bui&label=PROFILE+VIEWS&color=10B981&style=for-the-badge" />
   <img src="https://img.shields.io/badge/Institution-Dong_Thap_University-8B5CF6?style=for-the-badge&logo=education&logoColor=white" />
   <img src="https://img.shields.io/badge/Research-Fungal_Genomics-10B981?style=for-the-badge&logo=dna&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Pangenomics_%26_RNA--seq-6366F1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Pangenomics_%26_WGS-6366F1?style=for-the-badge" />
 </p>
 
 <br/>
