@@ -33,10 +33,6 @@
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## 📈 Activity Graph
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=VKhang-Bui&theme=react-dark)
-
 ## GitHub Stats
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=VKhang-Bui&show_icons=true&theme=nord)
