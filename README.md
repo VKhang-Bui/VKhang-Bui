@@ -41,7 +41,7 @@
 ## 📫 Contact
 
 - 🌐 **GitHub:** [VKhang-Bui](https://github.com/VKhang-Bui)
-- ✉️ **Email:** btai37999@gmail.com
+- ✉️ **Email:** vkhg.bui@gmail.com
 - 💼 **LinkedIn:** www.linkedin.com/in/khang-trang-179557425
 
 
